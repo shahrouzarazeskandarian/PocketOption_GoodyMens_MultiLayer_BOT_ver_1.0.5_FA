@@ -1,9 +1,9 @@
 ![تصویر تبلیغاتی PocketOption GoodyMens BOT](farsi.png)
-# PocketOption GoodyMens BOT نسخه 1.0
+# PocketOption GoodyMens MultiLayer BOT نسخه 1.0
 
 **ربات معامله‌گر هوشمند برای Pocket Option**
 
-به صفحه رسمی معرفی ربات PocketOption GoodyMens BOT خوش آمدید!
+به صفحه رسمی معرفی ربات PocketOption GoodyMens MultiLayer BOT خوش آمدید!
 
 ## 🚀 امکانات ربات
 
@@ -12,7 +12,7 @@
 - عملکرد سریع
 - رابط کاربری مدرن
 - استفاده آسان
-- 
+
   # معرفی استراتژی معاملاتی Multi-Layer
 ### سیستم تحلیل چندلایه بازار | نسخه 1.0
 
